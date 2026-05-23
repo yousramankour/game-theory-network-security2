@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest init -d)",
+      "Bash(npx shadcn@latest add card slider label input separator -y)",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite:*)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('main.py'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(node -e \"const p = require\\('react-plotly.js'\\); console.log\\(typeof p, typeof p.default, Object.keys\\(p\\)\\)\")",
+      "Bash(node -e \"const m = require\\('react-plotly.js/factory'\\); console.log\\(typeof m, typeof m.default\\)\")"
+    ]
+  }
+}
